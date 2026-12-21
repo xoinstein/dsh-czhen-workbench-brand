@@ -1,0 +1,3 @@
+- insert:
+    - id: czhen-workbench-brand
+      name: '@local/czhen-workbench-brand'

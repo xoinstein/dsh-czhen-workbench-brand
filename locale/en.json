@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Czhen workbench brand",
+    "description": "Replaces the sidebar brand with czhen.ai: the supplied galaxy mark, black in light themes and white in dark themes, plus a two-tone czhen.ai name instead of the DeepSeek Harness wordmark. The same theme-matched mark replaces the fish beside the blank new-session headline, and the blank-home background becomes a slowly rotating, twinkling galaxy starfield in place of the click-to-play pixel whale. The plugin claims these brand seats for the whole app, so they keep the new brand even beside another brand plugin; every other sidebar and hero control is untouched. Turn the bundle off in Plugins to hand the seats to the next occupant by priority: ds-bot if it is installed, otherwise the official marks and pixel whale."
+  }
+}
